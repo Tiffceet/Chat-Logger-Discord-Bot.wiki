@@ -24,10 +24,3 @@
 |`.torammap`|View a list of toram maps with their id to be used in `.tomana`|
 |`.ualive?` or `.ualive`|Check if the bot is working|
 |`.unscramble [word]`|Unscramble a word|
-
-## Server specific Command
-| Command       | Description |
-| ------------- | ------------- |
-|`.imaboi`|Set your role to King<br>_* This is exclusive to Lymerist_|
-|`.imagurl`|Set your role to Queen<br>_* This is exclusive to Lymerist_|
-|`.mc start`<br>`.mc status`<br>`.mc stop`|Control the server hosted on freemc.host<br>ip: `free6.freemc.host:32322`<br>version:`1.15.2`|
